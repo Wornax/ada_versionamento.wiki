@@ -33,25 +33,7 @@ Este repositório é um guia prático para aprender a usar o controle de versão
    - Revisões de código
    - Trabalho em equipe
 
-6. [Tópicos Avançados](#tópicos-avançados)
-   - Submódulos
-   - Hooks
-   - Reflog
-   - Comandos avançados
 
-7. [Dicas e Truques](#dicas-e-truques)
-   - .gitignore
-   - Aliases
-   - Gerenciando grandes arquivos
-   - Trabalhando offline
-
-8. [Recursos Extras](#recursos-extras)
-   - Livros recomendados
-   - Cursos online
-   - Comunidades
-
-9. [Perguntas Frequentes](#perguntas-frequentes)
-   - Respostas para perguntas comuns
 
 ## Introdução
 
